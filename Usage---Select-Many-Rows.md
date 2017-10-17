@@ -28,6 +28,8 @@ I wrote this class going for simplicity. As such, it is very easy to use.
 
 ```
 $stmt = $db->run("SELECT `fname`, `lname` FROM users")->fetchAll();
+//OR
+$stmt = $db->all("SELECT `fname`, `lname` FROM users");
 ```
 
 Notice the statement chaining of `fetchAll()`? That is telling the object to return all of the rows that match the query. In this case, it is literally every row of the table. This query will return an array containing:
@@ -72,9 +74,14 @@ Let's say, we only want all of the rows that contain the `fname` "John".
 
 ```
 $name = "John";
+
+//organized variables
 $stmt = $db->run("SELECT `fname`, `lname` FROM users WHERE fname=?", [$name])->fetchAll();
-//OR
+$stmt = $db->all("SELECT `fname`, `lname` FROM users WHERE fname=?", [$name]);
+
+//named variables
 $stmt = $db->run("SELECT `fname`, `lname` FROM users WHERE fname=:name", ["name" => $name])->fetchAll();
+$stmt = $db->all("SELECT `fname`, `lname` FROM users WHERE fname=:name", ["name" => $name]);
 ```
 
 As you can see, you pass the parameters as an array to the `run()` method, which will automatically detect that you are trying to prepare your query and will fill in the variables either in the order that they are in the query, or by the key of the array elements if you decide to do it that way.
