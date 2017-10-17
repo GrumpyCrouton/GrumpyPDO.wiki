@@ -56,6 +56,7 @@ $db = new GrumpyPDO("localhost", "username", "password", "database", $opt, $char
 > Note: In the example above with the $opt variable, these are the default settings of the class, but I was trying to show that you can set whatever you want there.
 
 >But Grumpy, what if I want to use GrumpyPDO's default attributes but change my charset? 
+
 You are able to do that as well! All you have to do is pass an empty array for the 5th parameter!
 
 ```
@@ -63,6 +64,7 @@ $db = new GrumpyPDO("localhost", "username", "password", "database", [], $charse
 ```
 
 >Oh, so I can't choose to not use any attributes?? 
+
 Pfft, of course you can! All you have to do is pass NULL to the 5th parameter! This will cause PDO to connect without any of the parameters, in other words, it will base it off of your PHP installation defaults.
 
 ```
