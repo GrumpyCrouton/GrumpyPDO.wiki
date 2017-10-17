@@ -28,7 +28,7 @@ I wrote this class going for simplicity. As such, it is very easy to use.
 
 ```
 $stmt = $db->run("SELECT `fname`, `lname` FROM users")->fetchAll();
-//OR
+//OR, as of V1.3
 $stmt = $db->all("SELECT `fname`, `lname` FROM users");
 ```
 
@@ -77,10 +77,12 @@ $name = "John";
 
 //organized variables
 $stmt = $db->run("SELECT `fname`, `lname` FROM users WHERE fname=?", [$name])->fetchAll();
+//OR, as of V1.3
 $stmt = $db->all("SELECT `fname`, `lname` FROM users WHERE fname=?", [$name]);
 
 //named variables
 $stmt = $db->run("SELECT `fname`, `lname` FROM users WHERE fname=:name", ["name" => $name])->fetchAll();
+//OR, as of V1.3
 $stmt = $db->all("SELECT `fname`, `lname` FROM users WHERE fname=:name", ["name" => $name]);
 ```
 
