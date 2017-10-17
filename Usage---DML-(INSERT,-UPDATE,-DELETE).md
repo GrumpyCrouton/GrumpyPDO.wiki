@@ -77,6 +77,8 @@ You have 3 new people that you want to add to the table, but it is wasteful to c
 
 With GrumpyPDO, you can make a multi-dimensional array that holds the values for every row you want to add. This makes it so the query is prepared only once, and then each set of data is executed separately. So, instead of 6 database calls for 3 sets of data, you do 4 database calls (1 per data execution, and 1 prepare).
 
+This is a really big deal, especially when you get into much higher amounts of data manipulation. Consider wanting to add 100 new rows to your table. Calling `run()` that many times would result in 200 database calls, but using this multi-dimensional method, it would only be 101 database calls.
+
 Let me show you can example.
 
 ```
