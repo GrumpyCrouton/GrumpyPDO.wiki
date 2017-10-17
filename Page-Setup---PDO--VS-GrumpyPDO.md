@@ -2,6 +2,10 @@
 
 One of the biggest differences between native `PDO` and GrumpyPDO is simplicity on page setup. On this wiki, I'm going to break down those differences.
 
+
+***
+
+
 ## GrumpyPDO
 
 ### Initial Setup
@@ -64,6 +68,10 @@ Pfft, of course you can! All you have to do is pass NULL to the 5th parameter! T
 ```
 $db = new GrumpyPDO("localhost", "username", "password", "database", NULL, $charset);
 ```
+
+
+***
+
 
 ## Native PDO
 
