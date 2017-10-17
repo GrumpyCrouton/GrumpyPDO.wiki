@@ -51,9 +51,9 @@ $charset = "utf8";
 $db = new GrumpyPDO("localhost", "username", "password", "database", $opt, $charset);
 ```
 
-> Note: This will completely overwrite the GrumpyPDO defaults, so you must include any attributes you want, even if they are enabled by default by GrumpyPDO!
+**_Note: This will completely overwrite the GrumpyPDO defaults, so you must include any attributes you want, even if they are enabled by default by GrumpyPDO!_**
 
-> Note: In the example above with the $opt variable, these are the default settings of the class, but I was trying to show that you can set whatever you want there.
+**_Note: In the example above with the $opt variable, these are the default settings of the class, but I was trying to show that you can set whatever you want there._**
 
 >But Grumpy, what if I want to use GrumpyPDO's default attributes but change my charset? 
 
