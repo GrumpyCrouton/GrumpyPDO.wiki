@@ -49,8 +49,7 @@ $db->run("UPDATE table SET fname=? WHERE uid=?", $variables);
 
 Deleting:
 ```
-$variables = [1];
-$db->run("DELETE FROM table WHERE uid=?", $variables);
+$db->run("DELETE FROM table WHERE uid=?", [1]);
 ```
 
 ### results
