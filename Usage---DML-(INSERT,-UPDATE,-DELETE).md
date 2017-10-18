@@ -97,6 +97,8 @@ $insert = [
 ];
 
 $db->run("INSERT INTO test (first_name, last_name) VALUES (?,?)", $insert);
+//OR
+$db->multi("INSERT INTO test (first_name, last_name) VALUES (?,?)", $insert);
 ```
 
 The above example will insert 3 new rows, while only preparing the query once and sending all of the data separately.
