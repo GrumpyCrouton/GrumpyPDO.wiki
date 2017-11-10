@@ -28,7 +28,11 @@ I wrote this class going for simplicity. As such, it is very easy to use.
 
 ```
 $stmt = $db->run("SELECT `fname`, `lname` FROM users")->fetchAll();
-//OR, as of V1.3
+```
+
+Or, as of V1.3, you can use this shorter syntax:
+
+```
 $stmt = $db->all("SELECT `fname`, `lname` FROM users");
 ```
 
@@ -72,19 +76,28 @@ Now, GrumpyPDO and native PDO syntax is very very similar, that is, until you ge
 
 Let's say, we only want all of the rows that contain the `fname` "John".
 
-```
-$name = "John";
+Let's declare a variable, `$name = "John";`.
 
-//organized variables
+##### Organized Variables
+```
 $stmt = $db->run("SELECT `fname`, `lname` FROM users WHERE fname=?", [$name])->fetchAll();
-//OR, as of V1.3
-$stmt = $db->all("SELECT `fname`, `lname` FROM users WHERE fname=?", [$name]);
-
-//named variables
-$stmt = $db->run("SELECT `fname`, `lname` FROM users WHERE fname=:name", ["name" => $name])->fetchAll();
-//OR, as of V1.3
-$stmt = $db->all("SELECT `fname`, `lname` FROM users WHERE fname=:name", ["name" => $name]);
 ```
+
+Or, as of V1.3, the short syntax:
+
+```
+$stmt = $db->all("SELECT `fname`, `lname` FROM users WHERE fname=?", [$name]);
+```
+
+##### Named Variables
+```
+$stmt = $db->run("SELECT `fname`, `lname` FROM users WHERE fname=:name", ["name" => $name])->fetchAll();
+```
+
+Or, as of V1.3, the short syntax:
+
+```
+$stmt = $db->all("SELECT `fname`, `lname` FROM users WHERE fname=:name", ["name" => $name]);
 
 As you can see, you pass the parameters as an array to the `run()` method, which will automatically detect that you are trying to prepare your query and will fill in the variables either in the order that they are in the query, or by the key of the array elements if you decide to do it that way.
 
