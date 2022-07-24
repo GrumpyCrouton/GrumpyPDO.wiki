@@ -2,6 +2,8 @@
 
 GrumpyPDO is an extension of PDO, so any regular PDO methods also work with GrumpyPDO. This means you can switch from regular PDO to GrumpyPDO at any time and it won't break your existing code.
 
+# Set Up GrumpyPDO
+
 ## Composer
 
 - GrumpyPDO has Composer support! The composer package is `grumpycrouton/grumpypdo`
