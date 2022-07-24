@@ -1,8 +1,12 @@
-# Composer
+# GrumpyPDO
+
+GrumpyPDO is an extension of PDO, so any regular PDO methods also work with GrumpyPDO. This means you can switch from regular PDO to GrumpyPDO at any time and it won't break your existing code.
+
+## Composer
 
 - GrumpyPDO has Composer support! The composer package is `grumpycrouton/grumpypdo`
 
-# Manual
+## Manual
 
 - Copy `grumpypdo.php` into your server, then include it in your page and initialize it as a variable.
 
@@ -11,7 +15,7 @@ include "grumpypdo.php";
 $db = new GrumpyPDO("localhost", "username", "password", "database");
 ```
 
-# Default Attributes
+## Default Attributes
 
 ```
 protected $default_attributes = array(
