@@ -71,6 +71,8 @@ $db->insert('users', $values);
 
 The update method allows you to perform basic update operations on a single table at a time. It's not very useful for more advanced updates.
 
+All `$where` conditions are separated by ` AND `.
+
 Since this method accepts a table name and database columns that may come from a user, thus is unsafe, we also run 2 extra queries when running the insert method. These queries verify the table name exists in the currently connected database, and also makes sure the columns passed to the query exist in the given table name.
 
 Note: This method does not support multiple data sets
