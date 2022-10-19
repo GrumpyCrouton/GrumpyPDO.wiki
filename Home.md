@@ -33,5 +33,7 @@ Whatever you pass will be added to, or overwrite, the existing attributes.
 
 ## Initialization Signature
 
-`__construct($hostname, $username, $password, $database, $attributes = array(), $dsn_prefix = "mysql", $dsn_param_string = "")`
+```
+__construct($hostname, $username, $password, $database, $attributes = array(), $dsn_prefix = "mysql", $dsn_param_string = "")
+```
 
