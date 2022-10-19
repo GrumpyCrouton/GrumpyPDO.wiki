@@ -89,7 +89,7 @@ Fetch an array of the result of the query as a key-value pair. The first column 
 Fetch an array of the result of the query as key-value pairs. The first column is the index, the value is an array of all of the values from the second column. The following example is based on the query `SELECT gender, name FROM users`
 ```
 {
- "male": {"name1", "name2"},
- "female": {"name3", "name4"}
+ "male": ["name1", "name2"],
+ "female": ["name3", "name4"]
 }
 ```
