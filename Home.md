@@ -30,3 +30,8 @@ protected $default_attributes = array(
 If you want to add more attributes, or alter existing ones, pass an array of attributes as a key->value pair as the 5th parameter of the class initialization.
 
 Whatever you pass will be added to, or overwrite, the existing attributes.
+
+## Initialization Signature
+
+`__construct($hostname, $username, $password, $database, $attributes = array(), $dsn_prefix = "mysql", $dsn_param_string = "")`
+
